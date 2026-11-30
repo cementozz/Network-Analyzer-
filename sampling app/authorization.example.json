@@ -1,0 +1,9 @@
+{
+  "approved": false,
+  "reference": "Replace with the university/NTRA authorization reference applicable to this equipment and activity",
+  "approved_by": "",
+  "valid_until": "2026-12-17",
+  "public_campus_areas_only": true,
+  "downlink_bands_hz": [],
+  "notes": "Enter only downlink ranges expressly covered by the applicable authorization, as [lower_hz, upper_hz]. This file is a record, not a permit."
+}

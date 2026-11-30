@@ -6,6 +6,7 @@ __pycache__/
 android app/build/
 android app/.keys/
 sampling app/authorization.json
+sampling app/live-tests/
 sampling app/result/*
 !sampling app/result/.gitkeep
-sampling app/live-tests/
+

@@ -1,0 +1,434 @@
+{
+  "schema": "guc-observatory/1",
+  "exported_utc": "2026-11-27T22:01:26.633+00:00",
+  "samples": [
+    {
+      "schema": "guc-observatory/1",
+      "sample_id": "20261127T220125388758Z_demo_7bac6dc7",
+      "source": "synthetic",
+      "synthetic": true,
+      "technology": "GSM",
+      "location": {
+        "id": "TEST01",
+        "name": "Synthetic test location",
+        "route": "Demo route",
+        "building": "Demo building",
+        "floor": "0",
+        "public_area": true,
+        "latitude": null,
+        "longitude": null,
+        "map_x": 0.0,
+        "map_y": 0.0
+      },
+      "repeat_index": 1,
+      "created_utc": "2026-11-27T22:01:25.388+00:00",
+      "created_local": "2026-11-28T00:01:25.429+02:00",
+      "timezone": "Africa/Cairo",
+      "notes": "Synthetic acceptance test only",
+      "receiver": {
+        "device": "synthetic generator",
+        "radio_id": "none",
+        "center_frequency_hz": 947400000.0,
+        "sample_rate_hz": 1083333.0,
+        "requested_center_frequency_hz": 947400000.0,
+        "requested_sample_rate_hz": 1083333.0,
+        "duration_requested_s": 0.2,
+        "gain_mode": "manual",
+        "gain_db": 30.0,
+        "amplitude_to_dbm_offset": null,
+        "calibration_note": "Offset applies only to this frequency, gain, rate, antenna and measurement convention.",
+        "backend": "synthetic"
+      },
+      "raw": {
+        "file": "iq.cf32",
+        "format": "cf32_le",
+        "samples_requested": 216667,
+        "continuous": true,
+        "sha256": "2ac482e406d29c092c21c2b1ce3074ddf956de713ea4b773b8500a86f1f1a078",
+        "samples": 216667,
+        "bytes": 1733336,
+        "clip_fraction": 0.0,
+        "mean_power_dbfs": -30.213078354150472
+      },
+      "capture_status": "complete",
+      "decoding_status": "fcch_consistent",
+      "lte_cells": [],
+      "gsm": {
+        "status": "fcch_consistent",
+        "carriers": [
+          {
+            "status": "fcch_consistent",
+            "tone_offset_hz": 67708.33333333333,
+            "frequency_tolerance_hz": 3000,
+            "bursts": [
+              {
+                "start_s": 0.0029907701510062004,
+                "duration_s": 0.0004984616918343667,
+                "coherence": 0.9803637135561345
+              },
+              {
+                "start_s": 0.049148322814868556,
+                "duration_s": 0.0004984616918343719,
+                "coherence": 0.9871593981150492
+              },
+              {
+                "start_s": 0.09530587547873091,
+                "duration_s": 0.0004984616918343719,
+                "coherence": 0.9946714463312907
+              },
+              {
+                "start_s": 0.14146342814259327,
+                "duration_s": 0.0004984616918343719,
+                "coherence": 0.9983880041820905
+              },
+              {
+                "start_s": 0.18762098080645565,
+                "duration_s": 0.0004984616918343441,
+                "coherence": 0.9983718709489882
+              }
+            ],
+            "matching_intervals_s": [
+              0.04615755266386236,
+              0.04615755266386236,
+              0.04615755266386236,
+              0.04615755266386237
+            ],
+            "evidence_note": "FCCH tone and 10/11 TDMA-frame spacing are evidence of GSM activity, not a decoded BSIC/operator. False detections remain possible; inspect evidence.",
+            "carrier_frequency_hz": 947400000.0,
+            "channel_energy_above_psd_floor_db": 9.39357595129916
+          }
+        ],
+        "candidate_count": 1,
+        "search_limit": "At most eight strongest energy candidates in this recording; not a whole-band survey.",
+        "evidence_note": "200 kHz raster energy candidates are tested for FCCH tone/burst/timing evidence. Frequency is the inferred carrier center, not the FCCH tone frequency."
+      },
+      "phone_observations": [],
+      "capture_start_utc": "2026-11-27T22:01:25.430+00:00",
+      "authorization_reference": "synthetic; no RF equipment used",
+      "capture_end_utc": "2026-11-27T22:01:25.469+00:00",
+      "analysis_utc": "2026-11-27T22:01:25.552+00:00"
+    },
+    {
+      "schema": "guc-observatory/1",
+      "sample_id": "20261127T220125573167Z_demo_f3573300",
+      "source": "synthetic",
+      "synthetic": true,
+      "technology": "GSM",
+      "location": {
+        "id": "TEST01",
+        "name": "Synthetic test location",
+        "route": "Demo route",
+        "building": "Demo building",
+        "floor": "0",
+        "public_area": true,
+        "latitude": null,
+        "longitude": null,
+        "map_x": 0.0,
+        "map_y": 0.0
+      },
+      "repeat_index": 2,
+      "created_utc": "2026-11-27T22:01:25.573+00:00",
+      "created_local": "2026-11-28T00:01:25.573+02:00",
+      "timezone": "Africa/Cairo",
+      "notes": "Synthetic acceptance test only",
+      "receiver": {
+        "device": "synthetic generator",
+        "radio_id": "none",
+        "center_frequency_hz": 947400000.0,
+        "sample_rate_hz": 1083333.0,
+        "requested_center_frequency_hz": 947400000.0,
+        "requested_sample_rate_hz": 1083333.0,
+        "duration_requested_s": 0.2,
+        "gain_mode": "manual",
+        "gain_db": 30.0,
+        "amplitude_to_dbm_offset": null,
+        "calibration_note": "Offset applies only to this frequency, gain, rate, antenna and measurement convention.",
+        "backend": "synthetic"
+      },
+      "raw": {
+        "file": "iq.cf32",
+        "format": "cf32_le",
+        "samples_requested": 216667,
+        "continuous": true,
+        "sha256": "2ac482e406d29c092c21c2b1ce3074ddf956de713ea4b773b8500a86f1f1a078",
+        "samples": 216667,
+        "bytes": 1733336,
+        "clip_fraction": 0.0,
+        "mean_power_dbfs": -30.213078354150472
+      },
+      "capture_status": "complete",
+      "decoding_status": "fcch_consistent",
+      "lte_cells": [],
+      "gsm": {
+        "status": "fcch_consistent",
+        "carriers": [
+          {
+            "status": "fcch_consistent",
+            "tone_offset_hz": 67708.33333333333,
+            "frequency_tolerance_hz": 3000,
+            "bursts": [
+              {
+                "start_s": 0.0029907701510062004,
+                "duration_s": 0.0004984616918343667,
+                "coherence": 0.9803637135561345
+              },
+              {
+                "start_s": 0.049148322814868556,
+                "duration_s": 0.0004984616918343719,
+                "coherence": 0.9871593981150492
+              },
+              {
+                "start_s": 0.09530587547873091,
+                "duration_s": 0.0004984616918343719,
+                "coherence": 0.9946714463312907
+              },
+              {
+                "start_s": 0.14146342814259327,
+                "duration_s": 0.0004984616918343719,
+                "coherence": 0.9983880041820905
+              },
+              {
+                "start_s": 0.18762098080645565,
+                "duration_s": 0.0004984616918343441,
+                "coherence": 0.9983718709489882
+              }
+            ],
+            "matching_intervals_s": [
+              0.04615755266386236,
+              0.04615755266386236,
+              0.04615755266386236,
+              0.04615755266386237
+            ],
+            "evidence_note": "FCCH tone and 10/11 TDMA-frame spacing are evidence of GSM activity, not a decoded BSIC/operator. False detections remain possible; inspect evidence.",
+            "carrier_frequency_hz": 947400000.0,
+            "channel_energy_above_psd_floor_db": 9.39357595129916
+          }
+        ],
+        "candidate_count": 1,
+        "search_limit": "At most eight strongest energy candidates in this recording; not a whole-band survey.",
+        "evidence_note": "200 kHz raster energy candidates are tested for FCCH tone/burst/timing evidence. Frequency is the inferred carrier center, not the FCCH tone frequency."
+      },
+      "phone_observations": [],
+      "capture_start_utc": "2026-11-27T22:01:25.574+00:00",
+      "authorization_reference": "synthetic; no RF equipment used",
+      "capture_end_utc": "2026-11-27T22:01:25.595+00:00",
+      "analysis_utc": "2026-11-27T22:01:25.666+00:00"
+    },
+    {
+      "schema": "guc-observatory/1",
+      "sample_id": "20261127T220125684364Z_demo_4fe3ea9e",
+      "source": "synthetic",
+      "synthetic": true,
+      "technology": "GSM",
+      "location": {
+        "id": "TEST01",
+        "name": "Synthetic test location",
+        "route": "Demo route",
+        "building": "Demo building",
+        "floor": "0",
+        "public_area": true,
+        "latitude": null,
+        "longitude": null,
+        "map_x": 0.0,
+        "map_y": 0.0
+      },
+      "repeat_index": 3,
+      "created_utc": "2026-11-27T22:01:25.684+00:00",
+      "created_local": "2026-11-28T00:01:25.684+02:00",
+      "timezone": "Africa/Cairo",
+      "notes": "Synthetic acceptance test only",
+      "receiver": {
+        "device": "synthetic generator",
+        "radio_id": "none",
+        "center_frequency_hz": 947400000.0,
+        "sample_rate_hz": 1083333.0,
+        "requested_center_frequency_hz": 947400000.0,
+        "requested_sample_rate_hz": 1083333.0,
+        "duration_requested_s": 0.2,
+        "gain_mode": "manual",
+        "gain_db": 30.0,
+        "amplitude_to_dbm_offset": null,
+        "calibration_note": "Offset applies only to this frequency, gain, rate, antenna and measurement convention.",
+        "backend": "synthetic"
+      },
+      "raw": {
+        "file": "iq.cf32",
+        "format": "cf32_le",
+        "samples_requested": 216667,
+        "continuous": true,
+        "sha256": "2ac482e406d29c092c21c2b1ce3074ddf956de713ea4b773b8500a86f1f1a078",
+        "samples": 216667,
+        "bytes": 1733336,
+        "clip_fraction": 0.0,
+        "mean_power_dbfs": -30.213078354150472
+      },
+      "capture_status": "complete",
+      "decoding_status": "fcch_consistent",
+      "lte_cells": [],
+      "gsm": {
+        "status": "fcch_consistent",
+        "carriers": [
+          {
+            "status": "fcch_consistent",
+            "tone_offset_hz": 67708.33333333333,
+            "frequency_tolerance_hz": 3000,
+            "bursts": [
+              {
+                "start_s": 0.0029907701510062004,
+                "duration_s": 0.0004984616918343667,
+                "coherence": 0.9803637135561345
+              },
+              {
+                "start_s": 0.049148322814868556,
+                "duration_s": 0.0004984616918343719,
+                "coherence": 0.9871593981150492
+              },
+              {
+                "start_s": 0.09530587547873091,
+                "duration_s": 0.0004984616918343719,
+                "coherence": 0.9946714463312907
+              },
+              {
+                "start_s": 0.14146342814259327,
+                "duration_s": 0.0004984616918343719,
+                "coherence": 0.9983880041820905
+              },
+              {
+                "start_s": 0.18762098080645565,
+                "duration_s": 0.0004984616918343441,
+                "coherence": 0.9983718709489882
+              }
+            ],
+            "matching_intervals_s": [
+              0.04615755266386236,
+              0.04615755266386236,
+              0.04615755266386236,
+              0.04615755266386237
+            ],
+            "evidence_note": "FCCH tone and 10/11 TDMA-frame spacing are evidence of GSM activity, not a decoded BSIC/operator. False detections remain possible; inspect evidence.",
+            "carrier_frequency_hz": 947400000.0,
+            "channel_energy_above_psd_floor_db": 9.39357595129916
+          }
+        ],
+        "candidate_count": 1,
+        "search_limit": "At most eight strongest energy candidates in this recording; not a whole-band survey.",
+        "evidence_note": "200 kHz raster energy candidates are tested for FCCH tone/burst/timing evidence. Frequency is the inferred carrier center, not the FCCH tone frequency."
+      },
+      "phone_observations": [],
+      "capture_start_utc": "2026-11-27T22:01:25.685+00:00",
+      "authorization_reference": "synthetic; no RF equipment used",
+      "capture_end_utc": "2026-11-27T22:01:25.714+00:00",
+      "analysis_utc": "2026-11-27T22:01:25.946+00:00"
+    },
+    {
+      "schema": "guc-observatory/1",
+      "sample_id": "20261127T220126463884Z_demo_7dab153d",
+      "source": "synthetic",
+      "synthetic": true,
+      "technology": "GSM",
+      "location": {
+        "id": "TEST01",
+        "name": "Synthetic test location",
+        "route": "Demo route",
+        "building": "Demo building",
+        "floor": "0",
+        "public_area": true,
+        "latitude": null,
+        "longitude": null,
+        "map_x": 0.0,
+        "map_y": 0.0
+      },
+      "repeat_index": 4,
+      "created_utc": "2026-11-27T22:01:26.463+00:00",
+      "created_local": "2026-11-28T00:01:26.489+02:00",
+      "timezone": "Africa/Cairo",
+      "notes": "Repeat test",
+      "receiver": {
+        "device": "synthetic generator",
+        "radio_id": "none",
+        "center_frequency_hz": 947400000.0,
+        "sample_rate_hz": 1083333.0,
+        "requested_center_frequency_hz": 947400000.0,
+        "requested_sample_rate_hz": 1083333.0,
+        "duration_requested_s": 0.2,
+        "gain_mode": "manual",
+        "gain_db": 30.0,
+        "amplitude_to_dbm_offset": null,
+        "calibration_note": "Offset applies only to this frequency, gain, rate, antenna and measurement convention.",
+        "backend": "synthetic"
+      },
+      "raw": {
+        "file": "iq.cf32",
+        "format": "cf32_le",
+        "samples_requested": 216667,
+        "continuous": true,
+        "sha256": "2ac482e406d29c092c21c2b1ce3074ddf956de713ea4b773b8500a86f1f1a078",
+        "samples": 216667,
+        "bytes": 1733336,
+        "clip_fraction": 0.0,
+        "mean_power_dbfs": -30.213078354150472
+      },
+      "capture_status": "complete",
+      "decoding_status": "fcch_consistent",
+      "lte_cells": [],
+      "gsm": {
+        "status": "fcch_consistent",
+        "carriers": [
+          {
+            "status": "fcch_consistent",
+            "tone_offset_hz": 67708.33333333333,
+            "frequency_tolerance_hz": 3000,
+            "bursts": [
+              {
+                "start_s": 0.0029907701510062004,
+                "duration_s": 0.0004984616918343667,
+                "coherence": 0.9803637135561345
+              },
+              {
+                "start_s": 0.049148322814868556,
+                "duration_s": 0.0004984616918343719,
+                "coherence": 0.9871593981150492
+              },
+              {
+                "start_s": 0.09530587547873091,
+                "duration_s": 0.0004984616918343719,
+                "coherence": 0.9946714463312907
+              },
+              {
+                "start_s": 0.14146342814259327,
+                "duration_s": 0.0004984616918343719,
+                "coherence": 0.9983880041820905
+              },
+              {
+                "start_s": 0.18762098080645565,
+                "duration_s": 0.0004984616918343441,
+                "coherence": 0.9983718709489882
+              }
+            ],
+            "matching_intervals_s": [
+              0.04615755266386236,
+              0.04615755266386236,
+              0.04615755266386236,
+              0.04615755266386237
+            ],
+            "evidence_note": "FCCH tone and 10/11 TDMA-frame spacing are evidence of GSM activity, not a decoded BSIC/operator. False detections remain possible; inspect evidence.",
+            "carrier_frequency_hz": 947400000.0,
+            "channel_energy_above_psd_floor_db": 9.39357595129916
+          }
+        ],
+        "candidate_count": 1,
+        "search_limit": "At most eight strongest energy candidates in this recording; not a whole-band survey.",
+        "evidence_note": "200 kHz raster energy candidates are tested for FCCH tone/burst/timing evidence. Frequency is the inferred carrier center, not the FCCH tone frequency."
+      },
+      "phone_observations": [],
+      "capture_start_utc": "2026-11-27T22:01:26.490+00:00",
+      "authorization_reference": "synthetic; no RF equipment used",
+      "capture_end_utc": "2026-11-27T22:01:26.523+00:00",
+      "analysis_utc": "2026-11-27T22:01:26.618+00:00"
+    }
+  ],
+  "policy": {
+    "broadcast_only": true,
+    "no_user_traffic_decode": true
+  }
+}
