@@ -1,0 +1,11 @@
+.tools/
+.runtime/
+__pycache__/
+.venv/
+*.pyc
+android app/build/
+android app/.keys/
+sampling app/authorization.json
+sampling app/result/*
+!sampling app/result/.gitkeep
+sampling app/live-tests/
